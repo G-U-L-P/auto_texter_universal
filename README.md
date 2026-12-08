@@ -203,7 +203,7 @@ A newer version of Auto Texter Pro is being explored, with potential improvement
 Auto Texter Pro is an independently developed project, designed, programmed, and maintained entirely by its creator.
 
 ---
-
+Copyright (c) 2026 Dhruv J Prakash
 ## License
 
 This project is currently independently maintained. A formal open-source license may be added in a future release.
