@@ -2,7 +2,7 @@
 
 **A Python-based desktop application for automated text messaging.**
 
-Auto Texter Pro is a lightweight desktop automation application developed entirely by **Dhruv J Prakash**. It automates repetitive text-entry tasks by selecting predefined messages, sending them at configurable intervals, tracking message usage, and maintaining a history of previously sent messages.
+Auto Texter Pro is a lightweight desktop automation application developed entirely by **Danny**. It automates repetitive text-entry tasks by selecting predefined messages, sending them at configurable intervals, tracking message usage, and maintaining a history of previously sent messages.
 
 The application uses Python's Tkinter interface and PyAutoGUI for keyboard automation.
 
@@ -13,7 +13,7 @@ The application uses Python's Tkinter interface and PyAutoGUI for keyboard autom
 
 **Auto Texter Pro is developed and published strictly for educational, experimental, and programming-learning purposes.**
 
-The developer, **Dhruv J Prakash**, does not endorse, encourage, recommend, or support the use of this software for unsolicited messaging, spam, harassment, disruption, or any other inappropriate activity.
+The developer, **Danny**, does not endorse, encourage, recommend, or support the use of this software for unsolicited messaging, spam, harassment, disruption, or any other inappropriate activity.
 
 The developer explicitly discourages the use of this application in public or private organizations, professional environments, commercial operations, or social media platforms where automated messaging may violate applicable rules, policies, or terms of service.
 
@@ -21,7 +21,7 @@ This software demonstrates Python programming concepts, graphical user interface
 
 **Limitation of Liability:**
 
-The developer and original author, Dhruv J Prakash, shall not be held responsible or liable for any misuse, damages, consequences, account restrictions, disciplinary actions, or other issues arising from the use, attempted use, distribution, or modification of this software.
+The developer and original author, Danny, shall not be held responsible or liable for any misuse, damages, consequences, account restrictions, disciplinary actions, or other issues arising from the use, attempted use, distribution, or modification of this software.
 
 Anyone who downloads, accesses, modifies, or uses this software assumes full responsibility for their actions and any resulting consequences.
 
@@ -196,14 +196,14 @@ A newer version of Auto Texter Pro is being explored, with potential improvement
 
 ## Development / Ownership
 
-**Dhruv J Prakash**
+**Danny**
 
 *Founder & CEO | Sole Developer*
 
 Auto Texter Pro is an independently developed project, designed, programmed, and maintained entirely by its creator.
 
 ---
-Copyright (c) 2026 Dhruv J Prakash
+Copyright (c) 2026 Danny
 ## License
 
 This project is currently independently maintained. A formal open-source license may be added in a future release.
