@@ -21,7 +21,7 @@ This software demonstrates Python programming concepts, graphical user interface
 
 **Limitation of Liability:**
 
-The developer and original author, Dhruv J Prakash, shall not be held responsible or liable for any misuse, damages, consequences, account restrictions, disciplinary actions, or other issues arising from the use, attempted use, distribution, or modification of this software.
+The developer and original author, Dhruv, shall not be held responsible or liable for any misuse, damages, consequences, account restrictions, disciplinary actions, or other issues arising from the use, attempted use, distribution, or modification of this software.
 
 Anyone who downloads, accesses, modifies, or uses this software assumes full responsibility for their actions and any resulting consequences.
 
