@@ -2,7 +2,7 @@
 
 **A Python-based desktop application for automated text messaging.**
 
-Auto Texter Pro is a lightweight desktop automation application developed entirely by **Dhruv J Prakash**. It automates repetitive text-entry tasks by selecting predefined messages, sending them at configurable intervals, tracking message usage, and maintaining a history of previously sent messages.
+Auto Texter Pro is a lightweight desktop automation application developed entirely by **Dhruv**. It automates repetitive text-entry tasks by selecting predefined messages, sending them at configurable intervals, tracking message usage, and maintaining a history of previously sent messages.
 
 The application uses Python's Tkinter interface and PyAutoGUI for keyboard automation.
 
